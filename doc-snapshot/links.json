@@ -1,0 +1,301 @@
+{
+ "root": "strands-typescript",
+ "savedAt": "2026-11-30",
+ "pages": {
+  "/strands-typescript/build-with-agents": [],
+  "/strands-typescript/webmcp": [
+   "/strands-typescript/frontend-tools"
+  ],
+  "/strands-typescript/quickstart": [
+   "/strands-typescript/deploy/agentcore",
+   "/strands-typescript/frontend-tools",
+   "/strands-typescript/generative-ui/tool-rendering",
+   "/strands-typescript/inspector",
+   "/strands-typescript/intelligence/quickstart"
+  ],
+  "/strands-typescript/frontend-tools": [
+   "/strands-typescript/generative-ui",
+   "/strands-typescript/human-in-the-loop",
+   "/strands-typescript/inspector"
+  ],
+  "/strands-typescript/multi-agent/subagents": [
+   "/strands-typescript/shared-state",
+   "/strands-typescript/shared-state/streaming"
+  ],
+  "/strands-typescript/telemetry": [],
+  "/strands-typescript/community-frameworks": [],
+  "/strands-typescript/prebuilt-components/chat": [
+   "/strands-typescript/custom-look-and-feel/css",
+   "/strands-typescript/custom-look-and-feel/headless-ui",
+   "/strands-typescript/custom-look-and-feel/slots",
+   "/strands-typescript/headless-threads",
+   "/strands-typescript/migrate/v2",
+   "/strands-typescript/prebuilt-components/copilot-threads-drawer",
+   "/strands-typescript/prebuilt-components/popup",
+   "/strands-typescript/prebuilt-components/sidebar"
+  ],
+  "/strands-typescript/prebuilt-components/sidebar": [
+   "/strands-typescript/custom-look-and-feel/slots",
+   "/strands-typescript/migrate/v2",
+   "/strands-typescript/prebuilt-components/chat",
+   "/strands-typescript/prebuilt-components/chat-controls",
+   "/strands-typescript/prebuilt-components/copilot-threads-drawer",
+   "/strands-typescript/prebuilt-components/popup"
+  ],
+  "/strands-typescript/prebuilt-components/popup": [
+   "/strands-typescript/custom-look-and-feel/slots",
+   "/strands-typescript/migrate/v2",
+   "/strands-typescript/prebuilt-components/chat",
+   "/strands-typescript/prebuilt-components/chat-controls",
+   "/strands-typescript/prebuilt-components/sidebar"
+  ],
+  "/strands-typescript/multimodal-attachments": [],
+  "/strands-typescript/prebuilt-components/chat-controls": [
+   "/strands-typescript/intelligence/capture-interactions"
+  ],
+  "/strands-typescript/voice": [
+   "/strands-typescript/multimodal-attachments"
+  ],
+  "/strands-typescript/generative-ui/reasoning": [
+   "/strands-typescript/custom-look-and-feel/reasoning-messages"
+  ],
+  "/strands-typescript/prebuilt-components/copilot-threads-drawer": [
+   "/strands-typescript/AG-UI-Streams",
+   "/strands-typescript/headless-threads",
+   "/strands-typescript/prebuilt-components/chat",
+   "/strands-typescript/threads-lifecycle"
+  ],
+  "/strands-typescript/headless-threads": [
+   "/strands-typescript/intelligence/quickstart",
+   "/strands-typescript/intelligence/self-hosting",
+   "/strands-typescript/intelligence/threads-explained",
+   "/strands-typescript/prebuilt-components/copilot-threads-drawer",
+   "/strands-typescript/threads-import",
+   "/strands-typescript/threads-lifecycle"
+  ],
+  "/strands-typescript/custom-look-and-feel/css": [
+   "/strands-typescript/custom-look-and-feel/headless-ui",
+   "/strands-typescript/custom-look-and-feel/slots"
+  ],
+  "/strands-typescript/custom-look-and-feel/slots": [
+   "/strands-typescript/custom-look-and-feel/markdown",
+   "/strands-typescript/generative-ui/tool-rendering"
+  ],
+  "/strands-typescript/custom-look-and-feel/markdown": [
+   "/strands-typescript/custom-look-and-feel/slots",
+   "/strands-typescript/generative-ui/tool-rendering"
+  ],
+  "/strands-typescript/custom-look-and-feel/headless-ui": [
+   "/strands-typescript/custom-look-and-feel/slots",
+   "/strands-typescript/programmatic-control"
+  ],
+  "/strands-typescript/generative-ui/tool-rendering": [],
+  "/strands-typescript/custom-look-and-feel/reasoning-messages": [],
+  "/strands-typescript/generative-ui/tool-based": [
+   "/strands-typescript/custom-look-and-feel/headless-ui",
+   "/strands-typescript/generative-ui/tool-rendering",
+   "/strands-typescript/human-in-the-loop"
+  ],
+  "/strands-typescript/generative-ui/components": [
+   "/strands-typescript/generative-ui/components/catalogs",
+   "/strands-typescript/generative-ui/components/from-a2ui",
+   "/strands-typescript/generative-ui/components/markdown-mode",
+   "/strands-typescript/generative-ui/components/standard-catalog",
+   "/strands-typescript/generative-ui/components/state-and-actions",
+   "/strands-typescript/generative-ui/components/surfaces",
+   "/strands-typescript/generative-ui/components/theming",
+   "/strands-typescript/generative-ui/components/transports",
+   "/strands-typescript/inspector"
+  ],
+  "/strands-typescript/generative-ui/components/surfaces": [
+   "/strands-typescript/generative-ui/components",
+   "/strands-typescript/generative-ui/components/catalogs"
+  ],
+  "/strands-typescript/generative-ui/components/catalogs": [
+   "/strands-typescript/generative-ui/components",
+   "/strands-typescript/generative-ui/components/standard-catalog",
+   "/strands-typescript/generative-ui/components/state-and-actions"
+  ],
+  "/strands-typescript/generative-ui/components/standard-catalog": [
+   "/strands-typescript/generative-ui/components/catalogs",
+   "/strands-typescript/generative-ui/components/standard-catalog/audio-player",
+   "/strands-typescript/generative-ui/components/standard-catalog/badge",
+   "/strands-typescript/generative-ui/components/standard-catalog/blockquote",
+   "/strands-typescript/generative-ui/components/standard-catalog/bold",
+   "/strands-typescript/generative-ui/components/standard-catalog/box",
+   "/strands-typescript/generative-ui/components/standard-catalog/button",
+   "/strands-typescript/generative-ui/components/standard-catalog/caption",
+   "/strands-typescript/generative-ui/components/standard-catalog/card",
+   "/strands-typescript/generative-ui/components/standard-catalog/carousel",
+   "/strands-typescript/generative-ui/components/standard-catalog/chart",
+   "/strands-typescript/generative-ui/components/standard-catalog/check-box",
+   "/strands-typescript/generative-ui/components/standard-catalog/choice-picker",
+   "/strands-typescript/generative-ui/components/standard-catalog/citation",
+   "/strands-typescript/generative-ui/components/standard-catalog/code",
+   "/strands-typescript/generative-ui/components/standard-catalog/column",
+   "/strands-typescript/generative-ui/components/standard-catalog/date-time-input",
+   "/strands-typescript/generative-ui/components/standard-catalog/divider",
+   "/strands-typescript/generative-ui/components/standard-catalog/entity-card",
+   "/strands-typescript/generative-ui/components/standard-catalog/favicon",
+   "/strands-typescript/generative-ui/components/standard-catalog/flashcard-flip",
+   "/strands-typescript/generative-ui/components/standard-catalog/flow",
+   "/strands-typescript/generative-ui/components/standard-catalog/follow-up",
+   "/strands-typescript/generative-ui/components/standard-catalog/form",
+   "/strands-typescript/generative-ui/components/standard-catalog/grid",
+   "/strands-typescript/generative-ui/components/standard-catalog/html-view",
+   "/strands-typescript/generative-ui/components/standard-catalog/icon",
+   "/strands-typescript/generative-ui/components/standard-catalog/image",
+   "/strands-typescript/generative-ui/components/standard-catalog/image-grid",
+   "/strands-typescript/generative-ui/components/standard-catalog/italic",
+   "/strands-typescript/generative-ui/components/standard-catalog/label",
+   "/strands-typescript/generative-ui/components/standard-catalog/link",
+   "/strands-typescript/generative-ui/components/standard-catalog/link-card",
+   "/strands-typescript/generative-ui/components/standard-catalog/list",
+   "/strands-typescript/generative-ui/components/standard-catalog/map",
+   "/strands-typescript/generative-ui/components/standard-catalog/markdown",
+   "/strands-typescript/generative-ui/components/standard-catalog/math",
+   "/strands-typescript/generative-ui/components/standard-catalog/modal",
+   "/strands-typescript/generative-ui/components/standard-catalog/popover",
+   "/strands-typescript/generative-ui/components/standard-catalog/pressable",
+   "/strands-typescript/generative-ui/components/standard-catalog/pulse-indicator",
+   "/strands-typescript/generative-ui/components/standard-catalog/radio",
+   "/strands-typescript/generative-ui/components/standard-catalog/radio-group",
+   "/strands-typescript/generative-ui/components/standard-catalog/row",
+   "/strands-typescript/generative-ui/components/standard-catalog/segmented-control",
+   "/strands-typescript/generative-ui/components/standard-catalog/select",
+   "/strands-typescript/generative-ui/components/standard-catalog/shimmer-text",
+   "/strands-typescript/generative-ui/components/standard-catalog/slider",
+   "/strands-typescript/generative-ui/components/standard-catalog/spacer",
+   "/strands-typescript/generative-ui/components/standard-catalog/strikethrough",
+   "/strands-typescript/generative-ui/components/standard-catalog/svg",
+   "/strands-typescript/generative-ui/components/standard-catalog/table",
+   "/strands-typescript/generative-ui/components/standard-catalog/tabs",
+   "/strands-typescript/generative-ui/components/standard-catalog/text",
+   "/strands-typescript/generative-ui/components/standard-catalog/text-area",
+   "/strands-typescript/generative-ui/components/standard-catalog/text-field",
+   "/strands-typescript/generative-ui/components/standard-catalog/title",
+   "/strands-typescript/generative-ui/components/standard-catalog/tooltip",
+   "/strands-typescript/generative-ui/components/standard-catalog/underline",
+   "/strands-typescript/generative-ui/components/standard-catalog/video",
+   "/strands-typescript/generative-ui/components/theming"
+  ],
+  "/strands-typescript/generative-ui/components/state-and-actions": [
+   "/strands-typescript/generative-ui/components/catalogs"
+  ],
+  "/strands-typescript/generative-ui/components/theming": [],
+  "/strands-typescript/generative-ui/components/transports": [
+   "/strands-typescript/generative-ui/components/markdown-mode",
+   "/strands-typescript/generative-ui/components/standard-catalog"
+  ],
+  "/strands-typescript/generative-ui/components/markdown-mode": [
+   "/strands-typescript/generative-ui/components/state-and-actions",
+   "/strands-typescript/generative-ui/components/surfaces",
+   "/strands-typescript/generative-ui/components/transports"
+  ],
+  "/strands-typescript/generative-ui/components/from-a2ui": [
+   "/strands-typescript/generative-ui/components/catalogs",
+   "/strands-typescript/generative-ui/components/markdown-mode",
+   "/strands-typescript/generative-ui/components/standard-catalog",
+   "/strands-typescript/generative-ui/components/state-and-actions",
+   "/strands-typescript/generative-ui/components/surfaces"
+  ],
+  "/strands-typescript/generative-ui/a2ui": [
+   "/strands-typescript/generative-ui/a2ui/dynamic-schema",
+   "/strands-typescript/generative-ui/a2ui/fixed-schema",
+   "/strands-typescript/generative-ui/a2ui/styling",
+   "/strands-typescript/generative-ui/components"
+  ],
+  "/strands-typescript/generative-ui/json-render": [
+   "/strands-typescript/generative-ui/hashbrown"
+  ],
+  "/strands-typescript/generative-ui/a2ui/dynamic-schema": [
+   "/strands-typescript/generative-ui/a2ui/fixed-schema"
+  ],
+  "/strands-typescript/generative-ui/a2ui/fixed-schema": [
+   "/strands-typescript/generative-ui/a2ui/advanced",
+   "/strands-typescript/generative-ui/a2ui/dynamic-schema"
+  ],
+  "/strands-typescript/generative-ui/hashbrown": [
+   "/strands-typescript/generative-ui/json-render"
+  ],
+  "/strands-typescript/generative-ui/mcp-apps": [
+   "/strands-typescript/intelligence/quickstart"
+  ],
+  "/strands-typescript/generative-ui/open-generative-ui": [
+   "/strands-typescript/frontend-tools"
+  ],
+  "/strands-typescript/shared-state": [
+   "/strands-typescript/inspector",
+   "/strands-typescript/programmatic-control",
+   "/strands-typescript/shared-state/agent-readonly",
+   "/strands-typescript/shared-state/rendering-in-app",
+   "/strands-typescript/shared-state/streaming"
+  ],
+  "/strands-typescript/shared-state/rendering-in-app": [
+   "/strands-typescript/shared-state",
+   "/strands-typescript/shared-state/agent-readonly",
+   "/strands-typescript/shared-state/streaming"
+  ],
+  "/strands-typescript/shared-state/agent-readonly": [
+   "/strands-typescript/inspector",
+   "/strands-typescript/shared-state",
+   "/strands-typescript/shared-state/streaming"
+  ],
+  "/strands-typescript/human-in-the-loop": [
+   "/strands-typescript/human-in-the-loop/headless",
+   "/strands-typescript/human-in-the-loop/useInterrupt",
+   "/strands-typescript/inspector"
+  ],
+  "/strands-typescript/human-in-the-loop/useInterrupt": [
+   "/strands-typescript/human-in-the-loop",
+   "/strands-typescript/human-in-the-loop/headless"
+  ],
+  "/strands-typescript/human-in-the-loop/headless": [
+   "/strands-typescript/human-in-the-loop",
+   "/strands-typescript/human-in-the-loop/useInterrupt"
+  ],
+  "/strands-typescript/threads-import": [
+   "/strands-typescript/generative-ui/a2ui",
+   "/strands-typescript/headless-threads",
+   "/strands-typescript/intelligence/quickstart",
+   "/strands-typescript/intelligence/threads-explained",
+   "/strands-typescript/prebuilt-components/copilot-threads-drawer",
+   "/strands-typescript/quickstart"
+  ],
+  "/strands-typescript/human-in-the-loop/governed-actions": [
+   "/strands-typescript/frontend-tools",
+   "/strands-typescript/human-in-the-loop",
+   "/strands-typescript/human-in-the-loop/useInterrupt"
+  ],
+  "/strands-typescript/inspector": [
+   "/strands-typescript/AG-UI-Streams",
+   "/strands-typescript/agent-config",
+   "/strands-typescript/agentic-protocols/ag-ui",
+   "/strands-typescript/backend/copilot-runtime",
+   "/strands-typescript/backend/runtime-endpoints",
+   "/strands-typescript/frontend-tools",
+   "/strands-typescript/generative-ui/components",
+   "/strands-typescript/headless-threads",
+   "/strands-typescript/intelligence/overview",
+   "/strands-typescript/intelligence/quickstart",
+   "/strands-typescript/learning",
+   "/strands-typescript/quickstart",
+   "/strands-typescript/shared-state",
+   "/strands-typescript/shared-state/agent-readonly",
+   "/strands-typescript/troubleshooting/debug-mode",
+   "/strands-typescript/troubleshooting/error-debugging",
+   "/strands-typescript/vs-code-extension"
+  ],
+  "/strands-typescript/vs-code-extension": [
+   "/strands-typescript/troubleshooting/event-inspector",
+   "/strands-typescript/troubleshooting/hook-explorer"
+  ],
+  "/strands-typescript/programmatic-control": [
+   "/strands-typescript/headless",
+   "/strands-typescript/human-in-the-loop"
+  ],
+  "/strands-typescript/agent-config": [
+   "/strands-typescript/shared-state"
+  ]
+ }
+}
