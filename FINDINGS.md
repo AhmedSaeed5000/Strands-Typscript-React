@@ -8,6 +8,14 @@ Stack: `@copilotkit/react-core` / `@copilotkit/runtime` / `@copilotkit/react-ui`
 
 None confirmed (no probe run yet).
 
+### [Adopt from A2UI](https://docs.copilotkit.ai/generative-ui/components/from-a2ui)
+**#13 The flight card is not rendered.**
+- **Result (team status document, 2026-12-02 alignment):** ❌. Status set from the team's document (Flow A2); the page is not filmed.
+
+### [Governed Action Approval UI](https://docs.copilotkit.ai/strands-typescript/human-in-the-loop/governed-actions)
+**#14 Only a LangGraph Python implementation of the governed actions is provided.**
+- **Result (team status document, 2026-12-02 alignment):** ❌. Status set from the team's document (Flow A2); the page is not filmed.
+
 ## Minor notes
 
 - **#1** Frontend Tools: the step-1 `agent.ts` uses `createModel()` and `SYSTEM_PROMPT` without importing them, and `createModel` is never shown; the step-2 prompt tells the model to call `render_bar_chart`, while the page's own tool is `change_background` (unconfirmed: whether the agent still calls `change_background`).
