@@ -2,6 +2,22 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-10 (generative-ui/a2ui, generative-ui/a2ui/dynamic-schema, generative-ui/components, generative-ui/components/markdown-mode, generative-ui/components/transports, generative-ui/open-generative-ui, human-in-the-loop/governed-actions, human-in-the-loop/headless, inspector, multimodal-attachments, prebuilt-components/copilot-threads-drawer, shared-state/agent-readonly, webmcp)
+
+- generative-ui/a2ui: LOW prose (+1 / -1)
+- generative-ui/a2ui/dynamic-schema: LOW prose (+1 / -1)
+- generative-ui/components/transports: LOW prose (+1 / -1)
+- generative-ui/components/markdown-mode: LOW prose (+2 / -2)
+- generative-ui/components: LOW prose (+1 / -1)
+- generative-ui/open-generative-ui: LOW prose (+1 / -1)
+- human-in-the-loop/headless: HIGH code (+1 / -0)
+- shared-state/agent-readonly: LOW prose (+1 / -1)
+- multimodal-attachments: LOW prose (+1 / -1)
+- human-in-the-loop/governed-actions: LOW prose (+1 / -1)
+- prebuilt-components/copilot-threads-drawer: LOW prose (+1 / -1)
+- webmcp: HIGH code, structure (+144 / -75)
+- inspector: LOW prose (+11 / -6)
+
 ## 2026-11-30
 
 - prebuilt-components/chat-controls: NEW new (+158 / -0)

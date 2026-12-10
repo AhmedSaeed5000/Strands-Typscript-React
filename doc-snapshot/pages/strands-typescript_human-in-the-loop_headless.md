@@ -69,6 +69,7 @@ function HeadlessInterruptPanel() {
   };
 
   const interruptElement = useInterrupt({
+    agentId: "interrupt-headless",
     renderInChat: false,
     render: ({ interrupt, resolve, cancel }) => (
       <div>

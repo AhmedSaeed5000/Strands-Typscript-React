@@ -1,6 +1,6 @@
 {
  "root": "strands-typescript",
- "savedAt": "2026-11-30",
+ "savedAt": "2026-12-10",
  "pages": {
   "/strands-typescript/build-with-agents": [],
   "/strands-typescript/webmcp": [
@@ -276,6 +276,7 @@
    "/strands-typescript/frontend-tools",
    "/strands-typescript/generative-ui/components",
    "/strands-typescript/headless-threads",
+   "/strands-typescript/intelligence/learned-skills",
    "/strands-typescript/intelligence/overview",
    "/strands-typescript/intelligence/quickstart",
    "/strands-typescript/learning",

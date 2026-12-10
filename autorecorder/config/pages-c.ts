@@ -56,7 +56,7 @@ export const PAGES_C = [
   {
     id: 'webmcp', name: 'Browser Agents - WebMCP', videoName: 'WebMCP',
     docPath: 'webmcp', route: 'webmcp',
-    ideFile: 'frontend/app/webmcp/OrderSearch.tsx', startLine: 1, endLine: 35,
+    ideFile: 'frontend/app/webmcp/OrderSearch.tsx', startLine: 1, endLine: 31,
     prompt: 'Which of my orders are shipped?',
   },
   {
