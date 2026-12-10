@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/strands-typescript (React pages, TypeScript tab only), found by following each page verbatim in this harness. **No page has been probed yet (owner hold before OpenAI calls): every entry below is read from the docs and the built harness, unconfirmed by probe.**
 
-Stack: `@copilotkit/react-core` / `@copilotkit/runtime` / `@copilotkit/react-ui` 1.90.2 (npm latest), `@ag-ui/client` 1.0.2 (the doc's pin), Next.js 16.4.5, React 19.3.0 · `@strands-agents/sdk` 1.27.0, `@ag-ui/aws-strands` 1.0.2, `express` 5.3.0, `@modelcontextprotocol/sdk` 1.32.2 · Node 24.21.0, npm 11 · Microsoft Windows 11 Pro · docs snapshot 2026-12-10. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
+Stack: `@copilotkit/react-core` / `@copilotkit/runtime` / `@copilotkit/react-ui` 1.92.0 (npm latest), `@ag-ui/client` 1.0.5 (npm latest; the doc pins 1.0.2), Next.js 16.4.5, React 19.3.0 · `@strands-agents/sdk` 1.27.0, `@ag-ui/aws-strands` 1.0.3, `express` 5.3.0, `@modelcontextprotocol/sdk` 1.32.2 · Node 24.21.0, npm 11 · Microsoft Windows 11 Pro · docs snapshot 2026-12-10. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
 
 ## Dev blockers
 

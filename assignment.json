@@ -3,7 +3,15 @@
  "ui": "react",
  "repo": "Strands-Typscript-React",
  "docBase": "https://docs.copilotkit.ai/strands-typescript/",
- "versions": {},
+ "versions": {
+  "@copilotkit/react-core": "1.92.0",
+  "@copilotkit/runtime": "1.92.0",
+  "@ag-ui/client": "1.0.5",
+  "next": "16.4.5",
+  "react": "19.3.0",
+  "@strands-agents/sdk": "1.27.0",
+  "@ag-ui/aws-strands": "1.0.3"
+ },
  "testedContext": {
   "os": "Microsoft Windows 11 Pro",
   "packageManager": "npm 11 (Node 24.21.0)"
