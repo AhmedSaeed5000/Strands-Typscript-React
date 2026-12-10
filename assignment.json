@@ -500,14 +500,15 @@
    "child": false,
    "docPath": "generative-ui/components/from-a2ui",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     11,
     13
    ],
    "notes": [
     "Issue: the flight card is not rendered (team status document).",
-    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)"
+    "status from the docs; to be confirmed by the first CI recording (owner: film directly, 2026-11-30)",
+    "Status ✅ from the team status document (2026-12-09): ✅. Was ❌; not probed."
    ],
    "links": [],
    "probed": false

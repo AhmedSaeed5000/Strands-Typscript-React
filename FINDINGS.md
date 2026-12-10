@@ -11,6 +11,7 @@ None confirmed (no probe run yet).
 ### [Adopt from A2UI](https://docs.copilotkit.ai/generative-ui/components/from-a2ui)
 **#13 The flight card is not rendered.**
 - **Result (team status document, 2026-12-02 alignment):** ❌. Status set from the team's document (Flow A2); the page is not filmed.
+- **Result (team status document, 2026-12-09):** ✅. Status set from the team's document; the page is filmed (not probed).
 
 ### [Governed Action Approval UI](https://docs.copilotkit.ai/strands-typescript/human-in-the-loop/governed-actions)
 **#14 Only a LangGraph Python implementation of the governed actions is provided.**
