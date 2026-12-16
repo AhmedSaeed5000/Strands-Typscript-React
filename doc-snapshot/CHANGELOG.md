@@ -2,6 +2,10 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-16 (quickstart)
+
+- quickstart: HIGH code, install (+1 / -1)
+
 ## 2026-12-10 (generative-ui/a2ui, generative-ui/a2ui/dynamic-schema, generative-ui/components, generative-ui/components/markdown-mode, generative-ui/components/transports, generative-ui/open-generative-ui, human-in-the-loop/governed-actions, human-in-the-loop/headless, inspector, multimodal-attachments, prebuilt-components/copilot-threads-drawer, shared-state/agent-readonly, webmcp)
 
 - generative-ui/a2ui: LOW prose (+1 / -1)
