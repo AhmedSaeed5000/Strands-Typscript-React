@@ -4,8 +4,8 @@
  "repo": "Strands-Typscript-React",
  "docBase": "https://docs.copilotkit.ai/strands-typescript/",
  "versions": {
-  "@copilotkit/react-core": "1.92.0",
-  "@copilotkit/runtime": "1.92.0",
+  "@copilotkit/react-core": "1.93.0",
+  "@copilotkit/runtime": "1.93.0",
   "@ag-ui/client": "1.0.5",
   "next": "16.4.5",
   "react": "19.3.0",
